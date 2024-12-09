@@ -3,6 +3,8 @@
 # Planirano za ovaj sprint:
 
 **Vukašin Markovic, 1051/2024**
+* Kreirati ChatSession (model, API, kolekcija, MongoDB) - individualni čet izmedju trenera i klijenta
+
 
 **Natalija Filipović, 1013/2024**
 
