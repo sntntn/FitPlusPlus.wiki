@@ -1,6 +1,6 @@
 ## 26.11 - 9.12
 
-## Planirano za ovaj sprint:
+# Planirano za ovaj sprint:
 
 **Vukašin Markovic, 1051/2024**
 
@@ -21,7 +21,7 @@
 
 ***
 
-## Uradjeno u ovom sprintu:
+# Uradjeno u ovom sprintu:
 
 **Vukašin Markovic, 1051/2024**
 
