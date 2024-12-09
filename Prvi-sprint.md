@@ -5,7 +5,7 @@
 **Vukašin Markovic, 1051/2024**
 * Postaviti osnovni skelet chat servisa.
 * Definisati modele za chat poruke.
-* Kreirati osnovnu strukturu baze podataka za čuvanje poruka i sesija
+* Kreirati osnovnu strukturu baze podataka za čuvanje poruka.
 * Implementirati osnovni API za slanje i primanje poruka.
 
 **Natalija Filipović, 1013/2024**
@@ -31,7 +31,7 @@
 * Resavanje [pada operativnog sistema prilikom pokretanja aplikacije na Linux operativnom sistemu](https://github.com/users/sntntn/projects/7?pane=issue&itemId=88693874&issue=sntntn%7CFitPlusPlus%7C4).
 * Implementiran osnovni skelet chat servisa.
 * Definisani modeli za chat poruke.
-* Kreirana osnovna strukturu baze podataka za poruke (MongoDB)
+* Kreirana osnovna strukturu baze podataka za poruke (MongoDB).
 * Implementiran API za slanje i primanje poruka (CRUD).
 
 
