@@ -16,7 +16,7 @@
 
 
 **Čitlučanin Iva, 1033/2024**
-
+* Istraživanje i analiza: Pregled postojećih tehnologija i tehnologija prethodno implementiranih mikroservisa radi usaglašavanja i doslednosti u budućoj implementaciji.
 
 ***
 **Milenković Stefan 1076/2024**
