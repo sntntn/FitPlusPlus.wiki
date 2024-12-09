@@ -32,7 +32,7 @@
 * Implementiran osnovni skelet chat servisa.
 * Definisani modeli za chat poruke.
 * Kreirana osnovna strukturu baze podataka za poruke (MongoDB).
-* Implementiran API za slanje i primanje poruka (CRUD).
+* Implementiran API za slanje i primanje poruka (**CR**UD).
 
 
 
