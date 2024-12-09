@@ -3,6 +3,9 @@
 # Planirano za ovaj sprint:
 
 **Vukašin Markovic, 1051/2024**
+* Front za ChatService
+* Interakcija ChatService sa PaymentService i NotificationService
+* Dodatne funkcionalnosti
 
 **Natalija Filipović, 1013/2024**
 
