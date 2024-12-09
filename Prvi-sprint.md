@@ -28,8 +28,12 @@
 # Uradjeno u ovom sprintu:
 
 **Vukašin Markovic, 1051/2024**
+* Resavanje [pada operativnog sistema prilikom pokretanja aplikacije na Linux operativnom sistemu](https://github.com/users/sntntn/projects/7?pane=issue&itemId=88693874&issue=sntntn%7CFitPlusPlus%7C4).
+
+
 
 **Natalija Filipović, 1013/2024**
+* Resavanje [pada operativnog sistema prilikom pokretanja aplikacije na Linux operativnom sistemu](https://github.com/users/sntntn/projects/7?pane=issue&itemId=88693874&issue=sntntn%7CFitPlusPlus%7C4).
 
 
 ***
