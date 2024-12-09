@@ -13,7 +13,9 @@
 
 ***
 **Milan Mitreski, 1073/2024**
-
+* Istraživanje i izbor biblioteka pogodnih za API Gateway i Service Discovery.
+* Početak implementacije Gateway servisa.
+* Omogućavanje registracije mikroservisa na Service Discovery server.
 
 **Čitlučanin Iva, 1033/2024**
 * Istraživanje i analiza: Pregled postojećih tehnologija i tehnologija prethodno implementiranih mikroservisa radi usaglašavanja i doslednosti u budućoj implementaciji.
@@ -42,6 +44,9 @@
 
 ***
 **Milan Mitreski, 1073/2024**
+* Izabran alat Consul (za Service Discovery) i biblioteka Ocelot (za API Gateway). Bitno je koristiti verziju 23.0.0 Ocelot-a (pretpostavka je da verzija 23.4.0 nije stabilna u smislu integracije sa Consul alatom).
+* Početna, stabilna verzija Gateway servisa implementirana, uz korišćenje Service Discovery-a.
+* Postojeći mikroservisi unapređeni tako da se registruju na Consul server, pri čemu postaju dostupni preko API Gateway-a.
 
 
 **Čitlučanin Iva, 1033/2024**
