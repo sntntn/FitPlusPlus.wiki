@@ -1,5 +1,5 @@
 ### [Home](https://github.com/sntntn/FitPlusPlus/wiki#-home)
 ### [Prvi sprint -> 26.11 - 9.12](https://github.com/sntntn/FitPlusPlus/wiki/Prvi-sprint)
 ### [Drugi sprint-> 10.12 - 23.12](https://github.com/sntntn/FitPlusPlus/wiki/Drugi-sprint)
-### [Treci sprint   -> 24.12 -  6.1](https://github.com/sntntn/FitPlusPlus/wiki/Tre%C4%87i-sprint)
-### [Cetvrti sprint ->  7.1  - 20.1](https://github.com/sntntn/FitPlusPlus/wiki/%C4%8Cetvrti-sptint)
+### [Treći sprint   -> 24.12 -  6.1](https://github.com/sntntn/FitPlusPlus/wiki/Tre%C4%87i-sprint)
+### [Četvrti sprint ->  7.1  - 20.1](https://github.com/sntntn/FitPlusPlus/wiki/%C4%8Cetvrti-sptint)
