@@ -50,7 +50,9 @@
 
 
 **Čitlučanin Iva, 1033/2024**
-
+* Istraženi prethodno implementirani mikroservisi
+* Održan sastanak sa timom radi uskladjivanja tehnologija
+* Predloženo refaktorisanje prethodno implementiranih mikroservisa i prebacivanje njihove zaduženosti u rezervacioni mikroservis
 
 ***
 **Milenković Stefan 1076/2024**
