@@ -11,6 +11,10 @@
 
 ***
 **Milan Mitreski, 1073/2024**
+* Povezati IdentityService sa implementiranim API Gateway-om i Service Discovery-jem
+* Premestiti konfiguraciju za Ocelot i Consul u `docker-compose.override.yml`
+* Započeti implementaciju NotificationService-a
+* Istražiti koje biblioteke su pogodne za push odnosno email notifikacije.
 
 
 **Čitlučanin Iva, 1033/2024**
