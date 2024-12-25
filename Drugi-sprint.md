@@ -29,10 +29,10 @@
 **Vukašin Markovic, 1051/2024**
 * Kreiran ChatSession model: Implementiran model za individualni čet između trenera i klijenta, uključujući polja za poruke i status sesije (otključana/zatvorena)
 * Razvijene i testirane HTTP metode:
-**         Implementirane osnovne CRUD operacije za rad sa sesijama.
-**         Sve metode uspešno upisuju i čitaju podatke iz baze podataka (MongoDB).
-**         Integracija sa Dockerom: MongoDB baza i aplikacija pokrenuti i povezani koristeći Docker kontejnere, omogućavajući lako i prenosivo razvojno okruženje.
-Testirano i potvrđeno ispravno ponašanje: Svi endpointi su testirani za rad sa podacima u MongoDB bazi u Docker okruženju.
+*        Implementirane osnovne CRUD operacije za rad sa sesijama.
+*        Sve metode uspešno upisuju i čitaju podatke iz baze podataka (MongoDB).
+*        Integracija sa Dockerom: MongoDB baza i aplikacija pokrenuti i povezani koristeći Docker kontejnere, omogućavajući lako i prenosivo razvojno okruženje.
+* Testirano i potvrđeno ispravno ponašanje: Svi endpointi su testirani za rad sa podacima u MongoDB bazi u Docker okruženju.
 
 **Natalija Filipović, 1013/2024**
 
