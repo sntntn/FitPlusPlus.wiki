@@ -17,9 +17,6 @@
 * Početak implementacije Gateway servisa.
 * Omogućavanje registracije mikroservisa na Service Discovery server.
 
-**Čitlučanin Iva, 1033/2024**
-* Istraživanje i analiza: Pregled postojećih tehnologija i tehnologija prethodno implementiranih mikroservisa radi usaglašavanja i doslednosti u budućoj implementaciji.
-
 ***
 **Milenković Stefan 1076/2024**
 
@@ -48,11 +45,6 @@
 * Početna, stabilna verzija Gateway servisa implementirana, uz korišćenje Service Discovery-a.
 * Postojeći mikroservisi unapređeni tako da se registruju na Consul server, pri čemu postaju dostupni preko API Gateway-a.
 
-
-**Čitlučanin Iva, 1033/2024**
-* Istraženi prethodno implementirani mikroservisi
-* Održan sastanak sa timom radi uskladjivanja tehnologija
-* Predloženo refaktorisanje prethodno implementiranih mikroservisa i prebacivanje njihove zaduženosti u rezervacioni mikroservis
 
 ***
 **Milenković Stefan 1076/2024**
