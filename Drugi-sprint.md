@@ -17,9 +17,6 @@
 * Istražiti koje biblioteke su pogodne za push odnosno email notifikacije.
 
 
-**Čitlučanin Iva, 1033/2024**
-
-
 ***
 **Milenković Stefan 1076/2024**
 
@@ -36,9 +33,6 @@
 
 ***
 **Milan Mitreski, 1073/2024**
-
-
-**Čitlučanin Iva, 1033/2024**
 
 
 ***
