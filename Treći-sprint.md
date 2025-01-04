@@ -25,12 +25,12 @@
 
 **Vukašin Marković, 1051/2024**
 Dodato ogranicenje trajanja sesije na 30 dana:
--- Implementirano automatsko otkljucavanje novih cet sesija sa podrazumevanim trajanjem od 30 dana.
--- Modifikovana metoda CreateChatSessionAsync tako da postavlja polje IsUnlocked na true i automatski dodaje datum isteka pri kreiranju sesije.
--- Refaktorisan kod za pouzdano rukovanje logikom isteka i otkljucavanja sesija.
+  - Implementirano automatsko otkljucavanje novih cet sesija sa podrazumevanim trajanjem od 30 dana.
+  - Modifikovana metoda CreateChatSessionAsync tako da postavlja polje IsUnlocked na true i automatski dodaje datum isteka pri kreiranju sesije.
+  - Refaktorisan kod za pouzdano rukovanje logikom isteka i otkljucavanja sesija.
 Ispravljena greska u trajanju sesije:
--- Identifikovan i otklonjen problem koji je uzrokovao nepravilno izracunavanje trajanja sesije.
--- Testirano i potvrdjeno da se sesije pravilno otkljucavaju i da dobijaju tacan datum isteka.
+  - Identifikovan i otklonjen problem koji je uzrokovao nepravilno izracunavanje trajanja sesije.
+  - Testirano i potvrdjeno da se sesije pravilno otkljucavaju i da dobijaju tacan datum isteka.
 
 **Natalija Filipović, 1013/2024**
 
