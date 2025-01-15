@@ -36,6 +36,10 @@ Ispravljena greska u trajanju sesije:
   - Identifikovan i otklonjen problem koji je uzrokovao nepravilno izracunavanje trajanja sesije.
   - Testirano i potvrdjeno da se sesije pravilno otkljucavaju i da dobijaju tacan datum isteka.
 
+Docker compose izmene pusovane na dev:
+  - Preimenovan fajl docker-compose.override.yaml u docker-compose.development.yaml kako bi se jasno oznacilo da se fajl koristi u razvojnoj fazi.
+  - Premestene zavisnosti iz docker-compose.override.yaml u docker-compose.yaml, u skladu sa potrebama projekta
+
 **Natalija Filipović, 1013/2024**
 
 
