@@ -5,3 +5,4 @@
 ### [Četvrti sprint ->  7.1  - 20.1](https://github.com/sntntn/FitPlusPlus/wiki/4.-sprint)
 ### [Peti sprint ->  21.1  - 03.2](https://github.com/sntntn/FitPlusPlus/wiki/5.-sprint)
 ### [Šesti sprint ->  04.2  - 17.2](https://github.com/sntntn/FitPlusPlus/wiki/6.-sprint)
+### [Šesti sprint ->  18.2  - 3.3](https://github.com/sntntn/FitPlusPlus/wiki/6.-sprint)
